@@ -1,5 +1,9 @@
 # Notas
 
+- Ejercicio realizado durante la clase del 2026/05/15
+- [TODO] Organizar como ejercicio de clase del día 02
+- Está incompleto
+
 ## Anotaciones
 
 ### 2026/05/15
